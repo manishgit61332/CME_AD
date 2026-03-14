@@ -1,0 +1,244 @@
+# ConnectME Ad — Image + Animation Prompts (16 Frames)
+# Generate each IMAGE at 16:9 aspect ratio (1920x1080)
+# Then use the ANIMATION prompt to bring it to life (3-5 sec per frame)
+# Use product reference photos from /Product Photos/ when available
+
+
+================================================================
+SEGMENT 1 — UBILL (Utility Billing Platform)
+================================================================
+
+FRAME 1-1: UBILL DASHBOARD
+---
+IMAGE PROMPT:
+Cinematic widescreen 16:9 photograph of a bright modern command center office in Dubai. A large ultra-wide curved monitor displays the UBILL utility billing management dashboard — clean white UI with orange accent elements, the Ubill logo (orange U with dark "bill" text) in the top-left corner, rows of meter billing data tables, consumption summary bar charts in orange and blue, automated invoice generation panels, and a prominent counter widget reading "500,000+ Meters Connected." The room has soft overhead LED panel lighting, glass partition walls, and a panoramic view of Dubai Marina skyline at golden hour through floor-to-ceiling windows. A professional facility manager in business attire is reviewing the data at a clean desk with keyboard and coffee cup. Warm natural lighting mixed with soft screen glow. Premium commercial advertising photography. Trustworthy, authoritative, scale-communicating mood. Widescreen cinematic composition, 16:9 aspect ratio.
+
+ANIMATION PROMPT:
+Slow dolly push-in toward the monitor screen. The dashboard data is alive — bar charts animate upward, the meter counter ticks from 499,800 to 500,000+. Screen elements subtly refresh. The facility manager's hand moves to point at a data trend. Warm ambient light shifts slightly as golden hour sun moves. Subtle depth-of-field rack from the person to the screen. Smooth, steady, 4 seconds. Professional corporate film feel.
+
+---
+
+FRAME 1-2: UBILL CITY SCALE
+---
+IMAGE PROMPT:
+Cinematic widescreen 16:9 aerial photograph of Dubai cityscape at golden hour sunset. Hundreds of modern residential towers and commercial buildings stretching across the frame. Clean overlay visualization showing thousands of subtle glowing light blue dots representing connected utility meters across all buildings, connected by thin translucent blue lines. All lines converge toward a central UBILL cloud node floating above the skyline. The visualization is elegant and minimal — like a constellation map overlaid on real architecture. Warm golden sunset light, blue sky, soft clouds. NOT neon, NOT cyberpunk. The text "500,000+ Meters Connected" appears in clean white typography in the upper portion of the frame. Bright, aspirational, premium. Professional commercial advertising quality. 16:9 aspect ratio.
+
+ANIMATION PROMPT:
+Slow aerial drone pull-back revealing the full city scope. Blue dots representing meters light up progressively across buildings — cascading from left to right like a wave. Thin blue connection lines draw themselves toward the central UBILL cloud node. The "500,000+" counter ticks upward rapidly. Golden hour light warms subtly. Gentle cloud movement in the sky. The city feels alive with data. 5 seconds, smooth and grand.
+
+---
+
+
+================================================================
+SEGMENT 2 — REAL BUILDING INFRASTRUCTURE
+================================================================
+
+FRAME 2-1: DUBAI APARTMENT TOWER
+---
+IMAGE PROMPT:
+Cinematic widescreen 16:9 exterior photograph of a premium modern Dubai residential apartment tower at golden hour. Glass facades reflecting warm sunset light, creating dramatic reflections. Well-maintained landscaping at the base with palm trees, manicured hedges, and a waterfront promenade. Contemporary architecture with clean lines. Blue sky with warm orange-tinted clouds. The building looks aspirational — the type of premium development that uses smart building infrastructure. Professional architectural photography. Bright, clean, inviting. Wide cinematic framing. 16:9 aspect ratio.
+
+ANIMATION PROMPT:
+Slow upward tilt from the palm tree-lined promenade to the top of the tower, revealing its full height. Glass facades shimmer with reflected golden hour sunlight. Pedestrians walk slowly along the waterfront. Palm tree fronds sway gently in the breeze. Soft clouds drift across the sky. Warm, aspirational feeling — this is where ConnectME technology lives. 4 seconds, smooth vertical pan.
+
+---
+
+FRAME 2-2: HVAC CORRIDOR WITH LABELED PIPES
+---
+IMAGE PROMPT:
+Cinematic widescreen 16:9 photograph of a well-lit service corridor inside a modern Dubai apartment building, shot from a low angle looking down the corridor. Clean HVAC infrastructure visible along the ceiling — chilled water supply pipe (insulated, labeled "CHW SUPPLY" on a blue label) and chilled water return pipe (labeled "CHW RETURN" on a red label) running parallel along the ceiling. LED panel lights illuminate the corridor evenly. The space is clean, organized, and professional — white walls, gray floor. Visible pipe junctions where meters and valves will be installed. A facility manager in a blazer and ID badge is standing in the corridor looking at a tablet, inspecting the systems. Bright editorial photography style. Premium commercial quality. 16:9 aspect ratio.
+
+ANIMATION PROMPT:
+Steady tracking shot moving forward through the corridor, following the pipes along the ceiling. Camera glides at eye level — the labeled supply (blue) and return (red) pipes lead the eye forward. LED panels pass overhead rhythmically. The facility manager looks up from his tablet, glances along the pipe run. Slight camera tilt upward to emphasize the infrastructure above. Clean, industrial, purposeful. 4 seconds, smooth forward dolly.
+
+---
+
+
+================================================================
+SEGMENT 3 — TECHKNAVE BTU METER (on Return Line)
+[Reference: Techknave BTU_meter.png — gray rectangular unit, model TKN204B,
+digital LCD display, keypad with numbered buttons, PT1000 temperature sensor
+probes (black rectangular clamp-on sensors), multiple cable glands,
+Techknave diamond logo, connectME branding]
+================================================================
+
+FRAME 3-1: BTU METER INSTALLED ON RETURN PIPE
+---
+IMAGE PROMPT:
+Cinematic widescreen 16:9 close-up photograph of a Techknave Clamp-on BTU Meter (model TKN204B) installed on a chilled water RETURN pipe at the top of a building corridor ceiling. The meter is a gray rectangular industrial unit with a digital LCD display showing energy readings, a numeric keypad, and multiple cable glands at the bottom. Two black PT1000 temperature sensor probes are clamped onto the pipe. The Techknave diamond logo and connectME branding are visible on the front panel. The pipe is insulated and labeled "CHILLED WATER RETURN" with a red label. Adjacent pipe labeled "CHILLED WATER SUPPLY" with a blue label. The ceiling space is well-lit with LED panel lighting. Clean professional installation with proper cable routing. Shot from slightly below, looking up at the installation — showing the real in-situ context. Sharp focus on the BTU meter, slight bokeh on background infrastructure. Bright, clean industrial photography. 16:9 aspect ratio.
+
+ANIMATION PROMPT:
+Slow push-in from a medium shot to a tight close-up of the BTU meter face. The LCD display digits flicker and update — showing live thermal energy readings. A subtle blue pulse of light ripples along the PT1000 sensor probes indicating active measurement. Focus racks smoothly from the background pipes to the meter's LCD screen. The Techknave logo and "CHILLED WATER RETURN" label come into sharp focus. Precision and trust. 4 seconds, smooth macro-style push.
+
+---
+
+FRAME 3-2: BTU METER DATA FLOW
+---
+IMAGE PROMPT:
+Cinematic widescreen 16:9 photograph of the same Techknave BTU meter (gray unit, TKN204B) installed on a chilled water return pipe in a building corridor. A clean augmented-reality-style graphic overlay shows data streaming from the meter: floating data labels reading "Thermal Energy: 1,452 kWh", "Temp Differential: 5.2°C", "Flow Rate: 25.8 GPM." The data labels are connected to the meter by thin clean blue lines. A small cloud icon labeled "Connected to Cloud" floats above. The visualization is subtle, elegant — like AR, NOT sci-fi neon. The Techknave branding and connectME logo are visible on the meter. Bright well-lit corridor background with LED ceiling lights. Mixed photography and clean motion-graphics style. The frame communicates that the meter is CONNECTED and sending real-time data to the cloud. Premium commercial quality. 16:9 aspect ratio.
+
+ANIMATION PROMPT:
+The data labels fade in one by one — "Thermal Energy: 1,452 kWh" appears first, then "Temp Differential: 5.2°C", then "Flow Rate: 25.8 GPM." Each appears with a gentle pop and a thin blue line draws itself from the label to the meter. The numbers tick and update live. Finally, a small cloud icon materializes above and a data stream particle effect flows upward from the meter into the cloud. Camera holds steady. Clean, elegant motion graphics over real footage. 5 seconds.
+
+---
+
+
+================================================================
+SEGMENT 4 — TECHKNAVE SMART M-BUS VALVE COMPACT (on Supply Line)
+[Reference: Compact valve — white rectangular motorized actuator with
+orange accent stripe on a brass ball valve. Separate orange LCD display
+unit with Techknave logo. One valve on a supply pipe. Show blue water
+inside the pipe to indicate flow.]
+================================================================
+
+FRAME 4-1: COMPACT VALVE ON SUPPLY LINE — VALVE OPEN
+---
+IMAGE PROMPT:
+Cinematic widescreen 16:9 photograph showing the exact typical installation of a Techknave Smart M-Bus Valve Compact system. The layout matches a technical diagram precisely:
+
+A horizontal copper HEADER PIPE runs across the bottom of the frame. Two vertical copper pipes rise upward from the header pipe, side by side, going up toward the FAHU/flat unit above.
+
+LEFT VERTICAL PIPE — RETURN LINE (water flows downward):
+- At the top: a gate valve (red handwheel)
+- Below it: a union fitting
+- Then: a FLOW CALCULATOR — a white/gray rectangular box with a small LCD display, mounted inline on the pipe
+- Below it: another union fitting
+- At the bottom where it meets the header pipe: another gate valve (red handwheel)
+- A downward arrow label "RETURN"
+
+RIGHT VERTICAL PIPE — SUPPLY LINE (water flows upward):
+- At the bottom where it meets the header pipe: a gate valve (red handwheel)
+- Above it: a union fitting
+- Then: the TECHKNAVE SMART M-BUS VALVE COMPACT — a white rectangular motorized actuator with an orange accent stripe, mounted on a brass ball valve, installed inline on the pipe
+- Above it: another union fitting
+- At the top: another gate valve (red handwheel)
+- An upward arrow label "SUPPLY"
+
+A thin M-Bus loop WIRE connects from the Flow Calculator on the left pipe across to the Compact Valve on the right pipe.
+
+Bright blue-tinted water is visible flowing upward through the supply pipe (transparent/cross-section effect) — the valve is OPEN. The space is a clean, well-lit building riser room with white walls and LED lighting. Only 4 gate valves total (one at each end of each pipe). Professional industrial photography, accurate to real installation. 16:9 aspect ratio.
+
+ANIMATION PROMPT:
+Camera holds steady on the valve. Blue water flows upward through the transparent pipe section — smooth, continuous flow. The LCD display shows a live flow reading ticking steadily. The valve actuator's status LED glows green — OPEN. The water movement is calm, satisfying, and clearly visible. This is the system working normally. 3 seconds, steady shot.
+
+---
+
+FRAME 4-2: COMPACT VALVE — REMOTE SHUTOFF (VALVE CLOSED)
+---
+IMAGE PROMPT:
+Cinematic widescreen 16:9 close-up photograph. Same setup — the Techknave Smart M-Bus Valve Compact on the vertical copper supply pipe. But now the valve is CLOSED. The pipe above the valve is empty/dry — no blue water. The pipe below the valve still shows blue water held back, stopped at the brass ball valve. The white actuator has rotated to the closed position. The LCD display reads "000" — zero flow. A smartphone is held in the foreground (slightly out of focus) showing the ConnectME app with the valve status toggled to "CLOSED" in red. The pipe section clearly shows the contrast — blue water below the valve, empty above. The valve has cut off supply to this flat. Well-lit riser space. Sharp, clear, immediate. 16:9 aspect ratio.
+
+ANIMATION PROMPT:
+Starts with blue water flowing upward (valve open). A phone notification appears — someone taps the OFF toggle on the app. The white actuator rotates 90 degrees with a smooth mechanical motion. The blue water flow slows, then stops. Water drains from the pipe section above the valve — leaving it empty. Water sits still below the valve, blocked. The LCD readout counts down to 000. Complete shutoff — clean, instant, remote. 5 seconds.
+
+---
+
+
+================================================================
+SEGMENT 5 — GASKONNECT (Gas Infrastructure Monitoring)
+[Reference: gaskonnect pulse reader.png — compact black device (TKN2801P),
+round front panel with orange accent ring, GasKonnect house logo,
+connectME branding, cable glands.
+Also: gas meter and valve control.png — Honeywell BK-G1.6M gas meter
+connected to GasKonnect controller with solenoid shutoff valve]
+================================================================
+
+FRAME 5-1: GASKONNECT INSTALLED
+---
+IMAGE PROMPT:
+Cinematic widescreen 16:9 photograph of a GasKonnect gas monitoring system installed in a clean, well-organized building utility room. The setup includes: a standard gas meter (Honeywell BK-G1.6M style with mechanical counter display) mounted on the wall, connected to a compact black GasKonnect Pulse Reader device (model TKN2801P) with its distinctive round front panel featuring an orange accent ring, the GasKonnect house logo, and connectME cloud branding. A solenoid shutoff valve is installed on the gas line below. Black cables connect the devices. The utility room has white/cream painted block walls, gray epoxy floor, LED ceiling panel lights, and proper gas safety signage — yellow "GAS SHUTOFF VALVE" labels, safety placards. A green LED glows on the GasKonnect unit. Professional industrial photography. Clean, bright, safety-conscious framing. 16:9 aspect ratio.
+
+ANIMATION PROMPT:
+Camera slowly pans from the gas meter (mechanical counter digits ticking slowly) downward along the pipe to the GasKonnect Pulse Reader. The green LED on the GasKonnect unit pulses steadily — indicating live monitoring. A subtle data readout appears next to the unit showing real-time gas flow rate. Camera continues down to the solenoid shutoff valve — a small indicator light confirms it's in "OPEN" safe mode. The yellow safety labels are visible throughout. Calm, watchful, safe. 4 seconds, smooth downward pan.
+
+---
+
+FRAME 5-2: GASKONNECT SAFETY DASHBOARD
+---
+IMAGE PROMPT:
+Cinematic widescreen 16:9 photograph of a tablet on a stand showing the GasKonnect monitoring dashboard in a bright modern facility management office. The dashboard UI shows: real-time gas consumption bar charts (blue and orange), a leak detection status panel with a large green "ALL CLEAR" badge, a safety alerts section with zero active alerts, and automated shutoff device controls listing devices. The GasKonnect logo (house icon) is visible in the app header. The UI uses blue as primary accent, green for safe status, and orange for alert states. Behind the tablet, a safety officer in a collared shirt reviews the data. Natural window light fills the modern office — plants, glass partitions visible. A secondary monitor in the background shows a multi-utility overview. This frame communicates SAFETY and multi-utility monitoring capability. Premium commercial technology photography. 16:9 aspect ratio.
+
+ANIMATION PROMPT:
+The dashboard is alive — bar chart bars animate upward showing today's gas consumption readings. The "ALL CLEAR" badge pulses gently with a green glow. The safety officer nods subtly — everything is under control. One alert card briefly flashes orange then resolves to green, showing the system actively catches and clears anomalies. Device status indicators show all devices online with green dots. Calm, confident, controlled. 4 seconds.
+
+---
+
+
+================================================================
+SEGMENT 6 — UCONNECT (Communication & Connectivity Layer)
+[Reference: wireless leak sensor.png — white compact Uconnect device,
+"Uconnect" branding in blue-purple gradient, "SENSOR 013" label,
+NFC symbol, attached to yellow braided leak detection rope cable]
+================================================================
+
+FRAME 6-1: UCONNECT GATEWAY HARDWARE
+---
+IMAGE PROMPT:
+Cinematic widescreen 16:9 photograph of a Uconnect IoT connectivity device installed in a clean building electrical panel. The Uconnect device is a compact white unit with "Uconnect" branding in a blue-to-dark gradient, sensor labels, and NFC symbol. It is wall-mounted inside a neat electrical cabinet with DIN rails, proper cable management, and status LEDs glowing blue indicating active connectivity. Additional Uconnect sensor nodes and a yellow braided leak detection cable are visible nearby. The cabinet is clean, organized, well-lit with overhead lighting. The installation looks professional and purposeful. This device is the communication backbone — it connects all physical meters, valves, and sensors to the ConnectME cloud platform. Premium industrial product photography. Clean, modern, organized. 16:9 aspect ratio.
+
+ANIMATION PROMPT:
+Slow reveal — camera starts on the yellow braided leak detection cable coiled neatly, then pans upward to the Uconnect gateway. Blue LEDs on the unit flash in a rhythmic pattern — transmitting data. Small particle effects (clean, not sci-fi) show data signals emanating from the device upward. Camera slowly pulls back to reveal the full organized electrical panel — multiple Uconnect nodes all blinking in sync, forming a communication network. The backbone is alive. 4 seconds, smooth upward pan to pull-back.
+
+---
+
+FRAME 6-2: UCONNECT CONNECTIVITY DIAGRAM
+---
+IMAGE PROMPT:
+Cinematic widescreen 16:9 infographic-style visualization on a clean white/light blue background. The frame shows the UCONNECT communication layer in an elegant diagram: BOTTOM ROW — clean silhouettes or icons of ConnectME infrastructure devices (BTU meter, Smart Valve, GasKonnect, Leak Sensor) arranged horizontally. MIDDLE — the UCONNECT gateway device, represented as a hub node with the Uconnect logo (blue gradient text). TOP — a clean light blue cloud shape representing the ConnectME cloud platform. Clean thin blue lines flow UPWARD from each device through the UCONNECT gateway to the cloud (data transmission), and thin lines flow DOWNWARD from the cloud through UCONNECT to the valve (remote commands). Labels identify each layer: "Field Devices", "UCONNECT Gateway", "ConnectME Cloud." The style is premium keynote-presentation quality — clean, minimal, informative. NOT sci-fi. 16:9 aspect ratio.
+
+ANIMATION PROMPT:
+The diagram builds itself from bottom to top. First, the device icons appear one by one along the bottom row with subtle fade-ins. Then the UCONNECT gateway hub materializes in the center with a pulse. Blue data lines draw themselves upward from each device to the gateway, then continue up to the cloud. The cloud icon forms softly. Then, a single orange line draws downward from the cloud through UCONNECT to the Smart Valve — demonstrating a remote command. Labels fade in at each layer. Keynote-quality animated infographic. 5 seconds.
+
+---
+
+
+================================================================
+SEGMENT 7 — UENERGY (Analytics & Energy Optimization)
+[Reference: UENERGY.jpg logo — green gradient "U" with dark "energy" text]
+================================================================
+
+FRAME 7-1: UENERGY ANALYTICS DASHBOARD
+---
+IMAGE PROMPT:
+Cinematic widescreen 16:9 photograph of a large widescreen monitor (or dual monitors) in a bright modern facility management office showing the UENERGY analytics platform. The dashboard displays: building energy performance heatmap (color-coded zones), consumption trend line charts over time in green and blue, zone-by-zone breakdown bar charts, energy efficiency scores with percentage indicators, and anomaly detection alert cards. The UENERGY logo (green gradient U + dark "energy" text) is visible in the dashboard header. The UI is clean, modern, data-rich but well-organized with white background and green accent colors. The office has natural light from large windows, glass partitions, and a view of Dubai buildings outside. A confident facility manager sits reviewing the data. Warm, empowering mood. Premium corporate technology photography. 16:9 aspect ratio.
+
+ANIMATION PROMPT:
+The dashboard data is alive — heatmap zones shift colors subtly as energy loads change. Line charts draw themselves across time showing consumption trends. Bar charts grow upward. Energy efficiency percentage scores count up to their final values (92%, 87%, 95%). The facility manager leans forward, clicks on a zone — it highlights and expands a detail panel. The screen is rich with motion but never chaotic. Controlled, intelligent, data-driven. 5 seconds, camera holds steady on the screen.
+
+---
+
+FRAME 7-2: UENERGY ACTIONABLE INSIGHTS
+---
+IMAGE PROMPT:
+Cinematic widescreen 16:9 close-up photograph focused on a specific section of the UENERGY dashboard screen. The screen section shows an insight card reading: "Building A — Zone 3: 23% Energy Reduction This Quarter" with a downward-trending green arrow graphic, a before/after comparison bar chart, and a list of optimization recommendations below. The UENERGY green accent color is prominent. Shallow depth of field — sharp focus on this insights panel, soft bokeh on the surrounding dashboard elements and the bright office environment behind. This frame communicates that the platform delivers REAL, ACTIONABLE RESULTS — not just raw data. Premium screen/technology photography. 16:9 aspect ratio.
+
+ANIMATION PROMPT:
+Tight focus on the insight card. The "23%" number counts up from 0% to 23% with a satisfying green counter animation. The downward arrow graphic draws itself. The before/after comparison bars animate — the "before" bar is tall (red/orange), the "after" bar shrinks down (green), and the gap between them highlights with a savings callout. Optimization recommendations bullet points appear one by one below. The background softly blurs more as the insight comes into sharp focus. Data that matters. 4 seconds.
+
+---
+
+
+================================================================
+SEGMENT 8 — CLOUD CONVERGENCE (ConnectME Ecosystem Finale)
+[Reference: ConnectME cloud logo — blue cloud shape with purple/magenta
+dot accents, IoT icons inside the cloud, "connectME" text below with
+orange circle around the M]
+================================================================
+
+FRAME 8-1: ALL PRODUCTS CONVERGE TO CLOUD
+---
+IMAGE PROMPT:
+Cinematic widescreen 16:9 premium advertising composition. A clean white background with a very soft blue gradient. At the BOTTOM of the frame, four ConnectME hardware products are arranged in a row on small white display pedestals: (left to right) a Techknave BTU meter (gray rectangular unit), a Smart M-Bus Valve Controller (white circular unit with orange stripe + brass valve), a GasKonnect Pulse Reader (black compact unit with orange ring), and a Uconnect sensor (white compact unit). From each product, an elegant clean light blue data stream rises UPWARD. All four streams converge into a stylized blue cloud shape at the TOP CENTER of the frame — the cloud has subtle purple and magenta glowing dot accents inside it, matching the ConnectME cloud logo. The composition tells the complete story: field devices → data streams → cloud platform. Studio photography combined with clean motion-graphics overlay. Premium, bright, aspirational. Apple keynote-presentation aesthetic. 16:9 aspect ratio.
+
+ANIMATION PROMPT:
+Products are revealed one by one from left to right — each appears with a subtle rising fade-in and a soft glow. As each product appears, a light blue data stream begins to rise upward from it in a smooth particle flow. All four streams travel upward and converge into the center. The ConnectME cloud logo materializes at the top — forming from the merging data streams. The cloud pulses with purple/magenta accents. The full ecosystem is now unified. Grand, aspirational, the pinnacle of the narrative. 5 seconds.
+
+---
+
+FRAME 8-2: CONNECTME BRAND PAYOFF (CLOSING FRAME)
+---
+IMAGE PROMPT:
+Cinematic widescreen 16:9 brand closing frame. The ConnectME cloud logo — a blue cloud shape filled with subtle IoT icons (gears, buildings, meters, connectivity symbols) and connected purple/magenta dots — is centered prominently in the frame, slightly larger than life. "connectME" text below the cloud with the signature orange circle around the "M." Behind the logo, a very subtle, warm-toned panoramic silhouette of a Dubai cityscape at golden hour — almost like a soft dream. A gentle blue-white glow emanates from behind the logo. Below the logo, the tagline in clean navy (#1A365D) typography: "Meters. Billing. Connectivity." Below the tagline, five capability words are arranged in a horizontal line separated by bullet dots: "Scale • Infrastructure • Measurement • Control • Intelligence." Generous white space surrounds everything. Premium typography, confident minimal design. This is the final frame — the viewer understands the complete ConnectME ecosystem. High-end brand advertisement closing shot. 16:9 aspect ratio.
+
+ANIMATION PROMPT:
+The ConnectME cloud logo gently breathes — a slow subtle scale pulse (1.0 to 1.02 and back). The purple/magenta dots inside the cloud twinkle softly. The "connectME" text fades in below the logo. The orange circle around the "M" draws itself on. A beat later, the tagline "Meters. Billing. Connectivity." fades in with elegant letter-by-letter reveal. Finally, the five capability words appear one by one: "Scale" → "Infrastructure" → "Measurement" → "Control" → "Intelligence" — each separated by a dot that pops in. The Dubai silhouette behind is barely visible, warm. Hold for 2 seconds on the complete composition. Confident, minimal. 5 seconds total.
